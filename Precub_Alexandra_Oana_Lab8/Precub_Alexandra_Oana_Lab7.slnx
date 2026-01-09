@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../gRPCClient/gRPCClient.csproj" />
+  <Project Path="Precub_Alexandra_Oana_Lab8.csproj" />
+</Solution>
